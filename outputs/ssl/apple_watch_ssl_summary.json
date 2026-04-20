@@ -1,0 +1,8 @@
+{
+  "n_windows": 23685,
+  "window_seconds": 600,
+  "stride_seconds": 30,
+  "channels": 4,
+  "seq_len": 600,
+  "keep_sleep_only": true
+}
